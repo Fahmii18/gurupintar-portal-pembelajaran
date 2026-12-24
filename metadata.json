@@ -1,0 +1,6 @@
+{
+  "name": "GuruPintar - Portal Pembelajaran & Manajemen Kelas",
+  "description": "Aplikasi manajemen kelas, presensi QR, penilaian tugas, dan portal belajar interaktif untuk Guru dan Siswa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
